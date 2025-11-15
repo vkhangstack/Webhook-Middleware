@@ -1,0 +1,19 @@
+###
+
+# curl -X POST http://localhost:8080/webhook \
+#    -H "Content-Type: application/json" \
+#    -H "X-Secret-Key: your-secret-key-here" \
+#    -d '{"type": "test.event", "data": {"message": "Hello"}}'
+POST http://localhost:8080/webhook
+X-Secret-Key: your-secret-key-here
+Content-Type: application/json
+
+{
+  "type": "test.event",
+  "data": {
+    "message": "Hello"
+  }
+}
+
+###
+
